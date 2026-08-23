@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\SoftDeletes;
+
+class Escuela extends Model
+{
+    use HasFactory, SoftDeletes;
+
+    protected $table = 'alumnos';
+
+    protected $fillable = [
+        'grade',
+        'name',
+        'age',
+        'address',
+        'phone',
+    ];
+}
